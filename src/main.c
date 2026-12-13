@@ -9,8 +9,7 @@
 #include <zephyr/device.h>
 
 #include <zephyr/drivers/display.h>
-#include <zephyr/drivers/video.h>
-#include <zephyr/drivers/video-controls.h>
+#include <zephyr/video/video.h>
 
 #include <zephyr/logging/log.h>
 LOG_MODULE_REGISTER(main, CONFIG_LOG_DEFAULT_LEVEL);
