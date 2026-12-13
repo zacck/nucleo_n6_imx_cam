@@ -1,0 +1,13 @@
+manifest:
+  projects:
+    - name: zephyr
+      url: https://github.com/zephyrproject-rtos/zephyr
+      revision: pull/103164/head
+      import:
+        name-allowlist:
+          - zephyr
+          - hal_st
+          - hal_stm32
+          - cmsis
+          - cmsis_6
+          - mcuboot
